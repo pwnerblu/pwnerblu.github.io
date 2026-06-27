@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>pwnerblu's site and projects</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #3b0a57, #6a0dad);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 30px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.85;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 800px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 20px;
+      backdrop-filter: blur(10px);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+    }
+
+    .card p {
+      margin: 0 0 15px;
+      opacity: 0.9;
+    }
+
+    a {
+      color: #ffd6ff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: auto;
+      padding: 20px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>pwnerblu's projects</h1>
+    <p>Hello there! Welcome to my GitHub pages site.</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>surrealra1n</h2>
+      <p>
+        A tether downgrade tool for some checkm8 64-bit devices.
+        Supports most A7 devices except iPad mini 3, all A8 iPhones/iPads, and all A11 iPhones. 
+        A12(X/Z)/A13 device support may be added in the future but no ETA.
+        Latest version of surrealra1n is v2.0 beta 4.
+      </p>
+      <a href="https://github.com/pwnerblu/surrealra1n" target="_blank">
+        View on GitHub →
+      </a>
+    </div>
+  </div>
+  <div class="container">
+    <div class="card">
+      <h2>My iOS Collection</h2>
+      <p>
+        A list of all of my devices.
+      </p>
+      <a href="https://pwnerblu.github.io/collection" target="_blank">
+        View →
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 pwnerblu
+  </footer>
+</body>
+</html>
